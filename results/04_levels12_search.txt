@@ -1,0 +1,8 @@
+q=5: no frame exists  (7 search nodes, 0.0 s)
+q=7: no frame exists  (23 search nodes, 0.0 s)
+q=11: no frame exists  (286 search nodes, 0.0 s)
+q=13: no frame exists  (1047 search nodes, 0.4 s)
+q=17: no frame exists  (9657 search nodes, 3.0 s)
+q=19: no frame exists  (28710 search nodes, 10.6 s)
+q=23: no frame exists  (203269 search nodes, 93.5 s)
+

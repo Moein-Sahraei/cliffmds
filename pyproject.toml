@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cliffmds"
+version = "0.1.0"
+description = "Clifford-adapted qudit quantum MDS codes under dephasing and erasure: exact finite-field tools"
+readme = "README.md"
+license = {text = "MIT"}
+authors = [{name = "Moein Sahraei"}]
+requires-python = ">=3.9"
+dependencies = ["numpy>=1.22"]
+keywords = ["quantum error correction", "qudit", "stabilizer codes", "Reed-Solomon", "biased noise", "MDS codes"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Topic :: Scientific/Engineering :: Physics",
+]
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+legacy = ["networkx>=2.6"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

@@ -1,0 +1,22 @@
+Table 1: leading coefficient A(F, eta) = lim P_L / p^2
+     eta |  original | polynomial |  best MDS |      best | one best frame (ties exist)
+     1/5 |   9.08333 |    9.08333 |   9.08333 |   9.08333 | (Z, Z, Z, Z, Z)
+       1 |   8.55000 |    6.74000 |   6.59000 |   6.58000 | (Z, X, XZ, XZ^2, XZ^3)
+      10 |   9.17107 |    2.60669 |   1.99926 |   1.99521 | (Z, X, XZ, XZ^2, XZ^3)
+     100 |   9.46081 |    1.62385 |   0.89010 |   0.88961 | (Z, X, XZ, XZ^2, XZ^3)
+   10000 |   9.49960 |    1.50125 |   0.75142 |   0.75141 | (Z, X, XZ, XZ^2, XZ^3)
+     inf |      19/2 |        3/2 |       3/4 |       3/4 | (Z, Z, X, XZ, XZ^2)
+
+MDS frames: 3000 of 7776;  frames reaching A_inf = 3/4: 1800 (1200 MDS)
+   original (Z, Z, Z, Z, Z)            collisions with non-dominant singles: 0
+ polynomial (X, XZ, XZ^4, XZ^4, XZ)    collisions with non-dominant singles: 24
+   best MDS (X, X, XZ, XZ^2, Z)        collisions with non-dominant singles: 12
+ distance-4 (Z, X, XZ, XZ^2, XZ^3)     collisions with non-dominant singles: 0
+
+Full channel (all error weights), optimal recovery:
+  p=1e-06, eta=100: poly 1.6239e-12  bestMDS 8.9011e-13  dist4 8.8962e-13
+  p=0.01, eta=100: poly 1.3774e-04  bestMDS 8.0787e-05  dist4 9.4963e-05
+  p=0.01, eta=10000: poly 5.9282e-06  bestMDS 5.4138e-06  dist4 7.8077e-05
+  p=0.001, eta=inf: poly 3.4355e-09  bestMDS 3.4355e-09  dist4 7.5212e-07
+
+Infinite bias, polynomial frame: P_L/p^3 at p=1e-3 = 3.43553 (limit 55/16 = 3.4375)

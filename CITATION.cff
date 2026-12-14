@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "cliffmds: Clifford-adapted qudit quantum MDS codes under dephasing and erasure"
+authors:
+  - family-names: Sahraei
+    given-names: Moein
+version: 0.1.0
+date-released: 2026-11-29
+license: MIT
+repository-code: https://github.com/Moein-Sahraei/cliffmds
